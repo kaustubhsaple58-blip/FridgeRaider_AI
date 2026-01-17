@@ -1,0 +1,7 @@
+{
+  "name": " FridgeRaider AI",
+  "description": "An ultra-modern food waste reduction tool with glassmorphism UI, AI-powered inventory tracking, recipe generation, and meal planning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
